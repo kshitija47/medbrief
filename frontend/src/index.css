@@ -1,0 +1,209 @@
+body {
+  margin: 0;
+  font-family: 'Inter', sans-serif;
+  background: #f6f8fc;
+  color: #1e293b;
+}
+
+/* NAVBAR */
+.navbar {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 18px 50px;
+  background: white;
+  box-shadow: 0 2px 12px rgba(0,0,0,0.08);
+  position: sticky;
+  top: 0;
+  z-index: 100;
+}
+
+.navbar h2 {
+  color: #2563eb;
+}
+
+.navbar span {
+  margin-left: 25px;
+  cursor: pointer;
+  font-weight: 500;
+  transition: 0.2s;
+}
+
+.navbar span:hover {
+  color: #2563eb;
+}
+
+/* HERO */
+.hero {
+  text-align: center;
+  padding: 120px 20px;
+  background: linear-gradient(135deg,#2563eb,#4f9cff);
+  color: white;
+}
+
+.hero h1 {
+  font-size: 42px;
+}
+
+.hero p {
+  font-size: 18px;
+  opacity: 0.9;
+}
+
+/* GLOBAL BUTTON */
+button {
+  padding: 14px 26px;
+  font-size: 16px;
+  font-weight: 600;
+  background: linear-gradient(135deg, #2563eb, #4f46e5);
+  color: white;
+  border: none;
+  border-radius: 12px;
+  cursor: pointer;
+  transition: all 0.25s ease;
+  box-shadow: 0 6px 18px rgba(37, 99, 235, 0.25);
+}
+
+button:hover {
+  transform: translateY(-2px) scale(1.03);
+  box-shadow: 0 10px 25px rgba(37, 99, 235, 0.35);
+}
+
+button:active {
+  transform: scale(0.97);
+}
+
+/* SPECIAL BUTTONS */
+.analyze-btn {
+  background: linear-gradient(135deg, #10b981, #059669);
+}
+
+.download-btn {
+  background: linear-gradient(135deg, #f59e0b, #d97706);
+}
+
+/* UPLOAD */
+.upload {
+  text-align: center;
+  padding: 60px 20px;
+}
+
+.upload h2 {
+  margin-bottom: 20px;
+}
+
+.upload-box {
+  background: white;
+  padding: 30px;
+  border-radius: 16px;
+  max-width: 450px;
+  margin: auto;
+  box-shadow: 0 8px 25px rgba(0,0,0,0.1);
+  transition: 0.3s;
+}
+
+.upload-box:hover {
+  transform: translateY(-5px);
+}
+
+/* FILE INPUT */
+input[type="file"] {
+  padding: 14px;
+  border: 2px dashed #2563eb;
+  border-radius: 12px;
+  background: #f8fafc;
+  cursor: pointer;
+  width: 100%;
+  font-size: 15px;
+  margin-bottom: 15px;
+}
+
+input[type="file"]:hover {
+  background: #eef2ff;
+}
+
+/* GRID */
+.grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit,minmax(260px,1fr));
+  gap: 25px;
+  padding: 30px;
+}
+
+/* CARD */
+.card {
+  background: white;
+  padding: 25px;
+  border-radius: 16px;
+  box-shadow: 0 6px 20px rgba(0,0,0,0.08);
+  transition: 0.3s;
+}
+
+.card:hover {
+  transform: translateY(-6px);
+  box-shadow: 0 10px 30px rgba(0,0,0,0.12);
+}
+
+/* RESULTS */
+.results {
+  padding: 60px 20px;
+}
+
+/* HISTORY */
+.history {
+  padding: 60px 20px;
+}
+
+.history-card {
+  background: white;
+  padding: 15px;
+  margin: 15px auto;
+  max-width: 650px;
+  border-left: 5px solid #2563eb;
+  border-radius: 10px;
+  box-shadow: 0 4px 10px rgba(0,0,0,0.05);
+}
+
+/* FOOTER */
+.footer {
+  text-align: center;
+  padding: 25px;
+  background: #2563eb;
+  color: white;
+  margin-top: 40px;
+}
+
+/* PDF PREVIEW */
+iframe {
+  width: 100%;
+  height: 420px;
+  margin-top: 20px;
+  border-radius: 12px;
+  border: none;
+}
+.toast {
+  position: fixed;
+  top: 20px;
+  left: 50%;
+  transform: translateX(-50%);
+  background: linear-gradient(135deg, #10b981, #059669);
+  color: white;
+  padding: 14px 28px;
+  border-radius: 12px;
+  font-weight: 600;
+  box-shadow: 0 8px 25px rgba(0,0,0,0.2);
+  z-index: 999;
+  animation: slideDown 0.4s ease;
+}
+
+/* animation */
+@keyframes slideDown {
+  from {
+    opacity: 0;
+    transform: translate(-50%, -30px);
+  }
+  to {
+    opacity: 1;
+    transform: translate(-50%, 0);
+  }
+}
